@@ -1,60 +1,143 @@
-<!--
-  GitHub Profile README for @udaysharmadev
-  Place this file in the repository: https://github.com/udaysharmadev/udaysharmadev
-  Most statistics below are fetched dynamically by their respective services.
---><div align="center">  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=190&section=header&text=Uday%20Sharma&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Building%20useful%20things%20with%20code%20%26%20AI&descAlignY=60&descSize=16" width="100%" alt="Uday Sharma profile banner" />  <h3>Hey there! I'm Uday 👋</h3>
-  <p><b>Developer · Tech Content Creator · Community Builder</b></p>
-  <p>Exploring AI, developer tools, open source, and products that make building easier.</p>  <p>
-    <a href="https://github.com/udaysharmadev"><img src="https://img.shields.io/badge/GitHub-udaysharmadev-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
-    <a href="https://www.instagram.com/udaysharmaaaaa/"><img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="https://www.linkedin.com/in/uday-sharma-5566a82b8"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://x.com/udaydotai"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  </p>  <img src="https://komarev.com/ghpvc/?username=udaysharmadev&style=flat-square&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" /></div>🧑‍💻 About Me
-- 🚀 I build projects around AI, developer experience, and useful tools.
-- 🎥 Tech content creator and community builder.
-- 🤝 Co-founder of HackShastra and founder of Devndez.
-- 🧑‍⚖️ Hackathon judge, mentor, and guest speaker.
-- 🌱 Always learning, experimenting, and building in public.
-- 💬 Interested in open source, AI-powered workflows, hackathons, and product engineering.
-My approach: Learn by building, share what I learn, and make technology easier for others to use.
+<div align="center">
 
-🛠️ Tech & Tools
+# 👋 Hey, I'm Vaibhav Gupta
+
+### A passionate software engineer from India 🇮🇳
+
+<p>
+  <a href="https://github.com/vaibhavabhigupta">
+    <img src="https://komarev.com/ghpvc/?username=vaibhavabhigupta&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="Profile views" />
+  </a>
+  <a href="https://github.com/vaibhavabhigupta?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-181717?style=for-the-badge&logo=github" alt="Explore repositories" />
+  </a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fvaibhavabhigupta&query=%24.public_repos&label=Public%20repos&logo=github&color=181717&style=for-the-badge" alt="Public repository count" />
+</p>
+
+<p>
+  <a href="mailto:vaibhav1abhigupta@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://linkedin.com/in/vaibhav-gupta23">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/of.vaibhav">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+</div>
+
+---
+
+## 🙋‍♂️ About Me
+
+- 💻 Passionate about software development and building useful things.
+- 🌱 Always learning, experimenting, and improving my skills.
+- 🤝 Interested in collaborating on meaningful projects.
+- 📫 Reach me at **[vaibhav1abhigupta@gmail.com](mailto:vaibhav1abhigupta@gmail.com)**.
+
+---
+
+## 🧰 Languages & Tools
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,git,github,vscode&perline=10" alt="Technology and tools" />
-</p>🚀 Featured Projects
+  <a href="https://developer.android.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" width="46" height="46" />
+  </a>
+  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="C" width="46" height="46" />
+  </a>
+  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="46" height="46" />
+  </a>
+  <a href="https://www.w3.org/Style/CSS/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="46" height="46" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="46" height="46" />
+  </a>
+</p>
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<!-- GitHub Stats Extended is the maintained successor to the original GitHub Readme Stats service. -->
+<a href="https://github.com/vaibhavabhigupta">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=vaibhavabhigupta&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Vaibhav's GitHub statistics" />
+</a>
+<a href="https://github.com/vaibhavabhigupta">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaibhavabhigupta&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+</a>
+
+<br />
+
+<a href="https://github.com/vaibhavabhigupta">
+  <img width="70%" src="https://streak-stats.demolab.com?user=vaibhavabhigupta&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</a>
+
+</div>
+
+### 📈 Contribution Activity & Commit Graph
+
+<div align="center">
+
+<a href="https://github.com/vaibhavabhigupta">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhavabhigupta&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+</a>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=vaibhavabhigupta&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub profile trophies" />
+</a>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+Check out my repositories and the projects I'm building:
+
 <p align="center">
-  <a href="https://github.com/udaysharmadev/Gravitas"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=Gravitas&theme=tokyonight&hide_border=true" alt="Gravitas repository" /></a>
-  <a href="https://github.com/udaysharmadev/Not-Ai"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=Not-Ai&theme=tokyonight&hide_border=true" alt="Not-Ai repository" /></a>
-  <a href="https://github.com/udaysharmadev/Hackathon-Starter-Pack-Complete-Guide-Roadmap"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=Hackathon-Starter-Pack-Complete-Guide-Roadmap&theme=tokyonight&hide_border=true" alt="Hackathon Starter Pack repository" /></a>
-  <a href="https://github.com/udaysharmadev/Ai-Roadmap"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=Ai-Roadmap&theme=tokyonight&hide_border=true" alt="AI Roadmap repository" /></a>
-  <a href="https://github.com/udaysharmadev/Free-Api"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=Free-Api&theme=tokyonight&hide_border=true" alt="Free API repository" /></a>
-  <a href="https://github.com/udaysharmadev/The-Hackathon-Simulator"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=udaysharmadev&repo=The-Hackathon-Simulator&theme=tokyonight&hide_border=true" alt="Hackathon Simulator repository" /></a>
-</p><p align="center"><a href="https://github.com/udaysharmadev?tab=repositories"><b>Explore all repositories →</b></a></p>📊 GitHub Analytics
-<div align="center">  <img height="170" src="https://github-readme-stats.vercel.app/api?username=udaysharmadev&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=udaysharmadev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&border_radius=12" alt="Most used languages" /></div><p align="center">
-  <img src="https://github-readme-streak-stats.demolab.com?user=udaysharmadev&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
-</p>⭐ Profile at a Glance
-<p align="center">
-  <img src="https://img.shields.io/github/repos/udaysharmadev?style=for-the-badge&logo=github&label=PUBLIC%20REPOSITORIES&color=2563eb" alt="Public repositories" />
-  <img src="https://img.shields.io/github/stars/udaysharmadev?style=for-the-badge&logo=github&label=STARS%20RECEIVED&color=f59e0b" alt="Stars received" />
-  <img src="https://img.shields.io/github/followers/udaysharmadev?style=for-the-badge&logo=github&label=FOLLOWERS&color=0891b2" alt="GitHub followers" />
-</p>📈 Contribution Activity
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=udaysharmadev&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true&radius=10" width="100%" alt="GitHub contribution activity graph" />
-</p>🐍 Contribution Snake
-<p align="center">
-  <img src="https://raw.githubusercontent.com/udaysharmadev/udaysharmadev/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
-</p>🏆 GitHub Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=udaysharmadev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" alt="GitHub profile trophies" />
-</p>🤝 Let's Connect
-<p align="center">
-  If you're building something interesting around AI, open source, developer tools, or hackathons, let's connect!
-  <br/><br/>
-  <a href="https://github.com/udaysharmadev">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/uday-sharma-5566a82b8">LinkedIn</a> ·
-  <a href="https://www.instagram.com/udaysharmaaaaa/">Instagram</a> ·
-  <a href="https://x.com/udaydotai">X</a>
-</p><div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1D4ED8,100:0F172A&height=100&section=footer" width="100%" alt="Footer banner" />
+  <a href="https://github.com/vaibhavabhigupta?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories" />
+  </a>
+</p>
+
+> **Want to feature specific projects here?** Pin up to six repositories on your GitHub profile (open your profile → **Customize your pins**). GitHub displays those pinned projects above this README, keeping the featured section accurate without hard-coded or placeholder project cards.
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always happy to connect, exchange ideas, and learn from other developers.
+
+<a href="mailto:vaibhav1abhigupta@gmail.com">Email</a> •
+<a href="https://linkedin.com/in/vaibhav-gupta23">LinkedIn</a> •
+<a href="https://instagram.com/of.vaibhav">Instagram</a> •
+<a href="https://github.com/vaibhavabhigupta">GitHub</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✨ Thanks for visiting my profile!
+
+*Keep learning. Keep building. Keep growing.* 🚀
+
 </div>
